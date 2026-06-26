@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Velvet Studio | Premium Salon & Bridal Services</title>
+    <meta name="description" content="Premium hair, skin & bridal services — crafted for you. Experience luxury at Velvet Studio.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-cream font-body text-dark antialiased overflow-x-hidden relative">
+    
+    <!-- Noise Texture Overlay -->
+    <div class="fixed inset-0 pointer-events-none opacity-[0.03] z-[9999] bg-[url('https://www.transparenttextures.com/patterns/natural-paper.png')]"></div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm border-b border-gold/10 z-50 transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-6 md:px-12 py-4 flex items-center justify-between">
+        <a href="#" class="text-2xl md:text-3xl font-heading font-bold text-gold tracking-tight">Velvet Studio</a>
+        
+        <!-- Desktop Links -->
+        <div class="hidden md:flex items-center space-x-8">
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#booking" id="btn-nav-book" class="btn-primary btn-book-trigger">Book Now</a>
+        </div>
+
+        <!-- Mobile Toggle (Simplified for vanilla) -->
+        <button id="menu-toggle" class="md:hidden text-dark p-2">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+      
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gold/10 px-6 py-6 space-y-4 shadow-xl">
+        <a href="#services" class="block text-lg font-medium">Services</a>
+        <a href="#gallery" class="block text-lg font-medium">Gallery</a>
+        <a href="#reviews" class="block text-lg font-medium">Reviews</a>
+        <a href="#contact" class="block text-lg font-medium">Contact</a>
+        <a href="#booking" id="btn-mobile-book" class="btn-primary block text-center btn-book-trigger">Book Now</a>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative min-h-screen flex items-center pt-20 bg-cream overflow-hidden">
+      <!-- Decorative SVG -->
+      <div class="absolute top-10 right-0 opacity-10 pointer-events-none">
+        <svg width="400" height="400" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <path fill="#C9956C" d="M44.7,-76.4C58.1,-69.2,69.2,-58.1,76.4,-44.7C83.7,-31.4,87.1,-15.7,86.2,-0.5C85.4,14.7,80.3,29.4,72.4,42.4C64.6,55.3,53.9,66.6,41,74.5C28.1,82.4,14,86.9,-0.6,87.9C-15.3,89,-30.5,86.5,-44.3,79.5C-58.1,72.6,-70.5,61.1,-78.9,47.4C-87.3,33.7,-91.7,16.8,-91.1,0.3C-90.6,-16.2,-85.1,-32.4,-75.6,-46C-66.2,-59.6,-52.7,-70.6,-38.3,-77.3C-23.9,-84,-11.9,-86.3,2.4,-90.4C16.6,-94.5,31.3,-83.5,44.7,-76.4Z" transform="translate(100 100)" />
+        </svg>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-6 md:px-12 grid md:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <div class="inline-flex items-center space-x-2 bg-gold/10 text-gold px-4 py-1.5 rounded-full text-sm font-semibold mb-6">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-gold opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-gold"></span>
+            </span>
+            <span>Premium Experience</span>
+          </div>
+          <h1 class="text-5xl md:text-7xl font-heading font-bold mb-6 leading-tight">
+            Where Beauty <br><span class="text-gold italic">Meets Luxury</span>
+          </h1>
+          <p class="text-lg md:text-xl text-muted mb-10 max-w-lg leading-relaxed">
+            Premium hair, skin & bridal services — crafted for you. Every detail is designed to make you feel extraordinary.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 mb-12">
+            <a href="#booking" id="btn-hero-book" class="btn-primary text-center btn-book-trigger">Book Appointment</a>
+            <a href="#services" class="btn-outline text-center">View Services</a>
+          </div>
+          
+          <!-- Trust Strip -->
+          <div class="flex flex-wrap items-center gap-6 md:gap-10 border-t border-gold/20 pt-8">
+            <div>
+              <div class="text-2xl font-bold font-heading">⭐ 4.9</div>
+              <div class="text-sm text-muted">Customer Rating</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold font-heading">500+</div>
+              <div class="text-sm text-muted">Happy Clients</div>
+            </div>
+            <div>
+              <div class="text-2xl font-bold font-heading">8 Years</div>
+              <div class="text-sm text-muted">Of Excellence</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="relative reveal delay-300">
+          <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+            <img src="/hero.png" alt="Velvet Studio Interior" class="w-full h-auto object-cover aspect-[4/5] md:aspect-auto">
+          </div>
+          <!-- Decorative elements -->
+          <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+            <p class="text-gold font-heading italic text-lg font-bold">"Radiate Elegance"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="section-padding bg-white relative overflow-hidden">
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Services</h2>
+          <div class="h-1 w-20 bg-gold mx-auto rounded-full mb-6"></div>
+          <p class="text-muted max-w-2xl mx-auto">Discover our range of bespoke treatments designed to rejuvenate your body and soul.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Haircut -->
+          <div class="glass-card p-8 flex flex-col items-start reveal">
+            <div class="text-5xl mb-6 transform transition-transform hover:scale-110 duration-300 cursor-default">✂️</div>
+            <h3 class="text-2xl font-bold mb-3">Haircut & Styling</h3>
+            <p class="text-muted mb-6">Expert cuts and signature styling tailored to your face shape and personal flair.</p>
+            <div class="mt-auto flex items-center justify-between w-full">
+              <span class="text-xl font-bold text-rose">From ₹299</span>
+              <a href="#" class="text-gold font-semibold hover:underline flex items-center group">
+                Know More 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bridal -->
+          <div class="glass-card p-8 flex flex-col items-start reveal delay-100">
+            <div class="text-5xl mb-6 transform transition-transform hover:scale-110 duration-300 cursor-default">💄</div>
+            <h3 class="text-2xl font-bold mb-3">Bridal Makeup</h3>
+            <p class="text-muted mb-6">Radiant and long-lasting makeup looks for your special day, using premium global brands.</p>
+            <div class="mt-auto flex items-center justify-between w-full">
+              <span class="text-xl font-bold text-rose">From ₹4999</span>
+              <a href="#" class="text-gold font-semibold hover:underline flex items-center group">
+                Know More 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Skin -->
+          <div class="glass-card p-8 flex flex-col items-start reveal delay-200">
+            <div class="text-5xl mb-6 transform transition-transform hover:scale-110 duration-300 cursor-default">✨</div>
+            <h3 class="text-2xl font-bold mb-3">Skin & Facial</h3>
+            <p class="text-muted mb-6">Deep cleansing and revitalizing facial treatments for a natural, healthy glow.</p>
+            <div class="mt-auto flex items-center justify-between w-full">
+              <span class="text-xl font-bold text-rose">From ₹599</span>
+              <a href="#" class="text-gold font-semibold hover:underline flex items-center group">
+                Know More 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Wellness -->
+          <div class="glass-card p-8 flex flex-col items-start reveal delay-300">
+            <div class="text-5xl mb-6 transform transition-transform hover:scale-110 duration-300 cursor-default">🧴</div>
+            <h3 class="text-2xl font-bold mb-3">Spa & Wellness</h3>
+            <p class="text-muted mb-6">Unwind with our curated spa therapies designed to melt away your daily stress.</p>
+            <div class="mt-auto flex items-center justify-between w-full">
+              <span class="text-xl font-bold text-rose">From ₹899</span>
+              <a href="#" class="text-gold font-semibold hover:underline flex items-center group">
+                Know More 
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section-padding bg-dark text-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">The Velvet Difference</h2>
+          <div class="h-1 w-20 bg-gold mx-auto rounded-full mb-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center items-center relative">
+          <!-- Item 1 -->
+          <div class="reveal">
+            <div class="w-20 h-20 bg-gold/20 rounded-full flex items-center justify-center mx-auto mb-6 text-gold text-4xl">🏅</div>
+            <h3 class="text-2xl font-bold mb-3">Certified Stylists</h3>
+            <p class="text-gray-400">Our experts are trained by industry leaders to deliver top-notch results.</p>
+          </div>
+          
+          <!-- Divider for mobile -->
+          <div class="md:hidden border-t border-gold/30 my-2 mx-auto w-1/2"></div>
+
+          <!-- Item 2 -->
+          <div class="reveal delay-100">
+            <div class="w-20 h-20 bg-gold/20 rounded-full flex items-center justify-center mx-auto mb-6 text-gold text-4xl">🌿</div>
+            <h3 class="text-2xl font-bold mb-3">Premium Products</h3>
+            <p class="text-gray-400">We use only the finest organic and global brand products for your care.</p>
+          </div>
+
+          <!-- Divider for mobile -->
+          <div class="md:hidden border-t border-gold/30 my-2 mx-auto w-1/2"></div>
+
+          <!-- Item 3 -->
+          <div class="reveal delay-200">
+            <div class="w-20 h-20 bg-gold/20 rounded-full flex items-center justify-center mx-auto mb-6 text-gold text-4xl">🧴</div>
+            <h3 class="text-2xl font-bold mb-3">Hygienic & Safe</h3>
+            <p class="text-gray-400">Your health is our priority. We maintain hospital-grade sanitation standards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="section-padding bg-cream">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Work</h2>
+          <div class="h-1 w-20 bg-gold mx-auto rounded-full mb-6"></div>
+          <p class="text-muted max-w-2xl mx-auto">A glimpse into the transformations we've crafted at Velvet Studio.</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+          <div class="aspect-square overflow-hidden rounded-2xl group reveal">
+            <img src="/hair.png" alt="Gallery 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-2xl group reveal delay-75">
+            <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=800&auto=format&fit=crop" alt="Gallery 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-2xl group reveal delay-150">
+            <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=800&auto=format&fit=crop" alt="Gallery 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-2xl group reveal delay-225">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800" alt="Gallery 4" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-2xl group reveal delay-300">
+            <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&q=80&w=800" alt="Gallery 5" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="aspect-square overflow-hidden rounded-2xl group reveal delay-375">
+            <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=800&auto=format&fit=crop" alt="Gallery 6" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="reviews" class="section-padding bg-white overflow-hidden">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-16 reveal">
+          <h2 class="text-4xl md:text-5xl font-bold mb-4">What Our Clients Say</h2>
+          <div class="h-1 w-20 bg-gold mx-auto rounded-full mb-6"></div>
+        </div>
+
+        <div class="flex overflow-x-auto pb-12 gap-8 no-scrollbar snap-x snap-mandatory md:grid md:grid-cols-3 md:overflow-visible">
+          <!-- Card 1 -->
+          <div class="min-w-[85vw] md:min-w-0 snap-center bg-cream/50 p-8 rounded-2xl border-l-4 border-gold shadow-sm reveal">
+            <div class="text-gold mb-4 text-xl">★★★★★</div>
+            <p class="text-lg italic mb-6 text-dark/80">"The best salon experience I've had in the city. The staff is professional and the ambiance is truly luxurious."</p>
+            <div class="font-bold">Ananya Sharma</div>
+            <div class="text-sm text-gold">Bridal Makeup</div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="min-w-[85vw] md:min-w-0 snap-center bg-cream/50 p-8 rounded-2xl border-l-4 border-gold shadow-sm reveal delay-100">
+            <div class="text-gold mb-4 text-xl">★★★★★</div>
+            <p class="text-lg italic mb-6 text-dark/80">"Absolutely loved my hair transformation. Velvet Studio knows exactly what suits your face shape. Highly recommended!"</p>
+            <div class="font-bold">Rohan Mehta</div>
+            <div class="text-sm text-gold">Premium Haircut</div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="min-w-[85vw] md:min-w-0 snap-center bg-cream/50 p-8 rounded-2xl border-l-4 border-gold shadow-sm reveal delay-200">
+            <div class="text-gold mb-4 text-xl">★★★★★</div>
+            <p class="text-lg italic mb-6 text-dark/80">"A hidden gem for facials. My skin has never looked better. The rose gold theme is just gorgeous!"</p>
+            <div class="font-bold">Priya Verma</div>
+            <div class="text-sm text-gold">Glow Facial</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING CTA -->
+    <section id="booking" class="py-24 bg-cream text-dark relative">
+      <div class="max-w-7xl mx-auto px-6 text-center reveal">
+        <h2 class="text-4xl md:text-5xl font-heading font-bold mb-16 tracking-tight">Ready for Your <span class="text-gold">Glow Up?</span></h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl mx-auto">
+          <!-- Call Action -->
+          <div class="flex flex-col items-center">
+            <a href="tel:+919876543210" class="group flex flex-col items-center">
+              <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center text-gold mb-6 transition-all duration-300 group-hover:bg-gold group-hover:text-white group-hover:scale-105 shadow-lg border border-gold/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3 tracking-wide">Call Us</h3>
+              <p class="text-muted text-sm">Instant booking & inquiries</p>
+            </a>
+          </div>
+
+          <!-- WhatsApp Action -->
+          <div class="flex flex-col items-center">
+            <a href="https://wa.me/919876543210" target="_blank" class="group flex flex-col items-center">
+              <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center text-gold mb-6 transition-all duration-300 group-hover:bg-gold group-hover:text-white group-hover:scale-105 shadow-lg border border-gold/10">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.301-.15-1.767-.872-2.04-.971-.272-.1-.47-.15-.67.15-.198.3-.77.971-.944 1.171-.173.2-.347.225-.648.075-.301-.15-1.27-.468-2.42-1.493-.894-.798-1.5-1.783-1.674-2.083-.174-.3-.018-.462.13-.611.135-.134.3-.35.45-.525.151-.175.202-.3.303-.5.1-.2.05-.375-.025-.525-.075-.15-.671-1.62-.92-2.22-.241-.58-.487-.5-.67-.51-.172-.01-.37-.01-.568-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.018-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.199 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.767-.721 2.015-1.419.247-.698.247-1.297.173-1.419-.074-.122-.272-.198-.573-.348zM12.067 20c-1.802 0-3.567-.484-5.111-1.4l-.366-.218-3.794.995 1.013-3.7-.239-.38C2.64 13.784 2 11.961 2 10.067 2 4.516 6.516 0 12.067 0 17.618 0 22.134 4.516 22.134 10.067 22.134 15.618 17.618 20 12.067 20zm6.953-15.914c-1.858-1.858-4.329-2.88-6.953-2.88-5.419 0-9.827 4.408-9.827 9.827 0 1.731.452 3.42 1.309 4.908l1.392 2.414-1.036 3.784 3.864-1.014 1.408.835c1.45.86 3.097 1.314 4.792 1.314 5.421 0 9.829-4.408 9.829-9.827 0-2.625-1.022-5.095-2.88-6.953z"/></svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3 tracking-wide">WhatsApp</h3>
+              <p class="text-muted text-sm">Styling consultants available</p>
+            </a>
+          </div>
+
+          <!-- Online Action -->
+          <div class="flex flex-col items-center">
+            <a href="#" id="btn-online-book" class="group flex flex-col items-center btn-book-trigger">
+              <div class="w-20 h-20 bg-white rounded-full flex items-center justify-center text-gold mb-6 transition-all duration-300 group-hover:bg-gold group-hover:text-white group-hover:scale-105 shadow-lg border border-gold/10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+              </div>
+              <h3 class="text-xl font-bold mb-3 tracking-wide">Book Online</h3>
+              <p class="text-muted text-sm">Instant confirmation</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="contact" class="pt-24 pb-12 bg-dark-premium text-white relative overflow-hidden">
+      <!-- Subtle Decorative Glow -->
+      <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
+      
+      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-20">
+          
+          <!-- Brand Column -->
+          <div class="lg:col-span-5 reveal">
+            <a href="#" class="text-4xl font-heading font-bold text-gold mb-8 block tracking-tighter">Velvet Studio</a>
+            <p class="text-gray-400 text-lg max-w-md mb-10 leading-relaxed">
+              Experience the pinnacle of beauty and wellness. We combine traditional artistry with modern luxury to create a sanctuary just for you.
+            </p>
+            <div class="flex space-x-5">
+              <a href="#" class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center text-gold hover:bg-gold hover:text-white transition-all duration-300" aria-label="Instagram">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center text-gold hover:bg-gold hover:text-white transition-all duration-300" aria-label="Facebook">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+              </a>
+              <a href="#" class="w-12 h-12 rounded-full border border-gold/30 flex items-center justify-center text-gold hover:bg-gold hover:text-white transition-all duration-300" aria-label="Twitter">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Info Grid -->
+          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-12">
+            <div class="reveal delay-100">
+              <h4 class="text-sm uppercase tracking-widest text-gold font-bold mb-6">Contact Us</h4>
+              <ul class="space-y-4 text-gray-300">
+                <li class="flex items-start group">
+                  <span class="text-gold mr-3 mt-1">📍</span>
+                  <span class="group-hover:text-gold transition-colors duration-200 cursor-default">123 Luxury Lane, Elegant Heights, Mumbai 400001</span>
+                </li>
+                <li class="flex items-center group">
+                  <span class="text-gold mr-3">📞</span>
+                  <a href="tel:+919876543210" class="group-hover:text-gold transition-colors duration-200">+91 98765 43210</a>
+                </li>
+                <li class="flex items-center group">
+                  <span class="text-gold group-hover:text-[#25D366] mr-3 transition-colors duration-200 flex items-center justify-center w-5 h-5">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.301-.15-1.767-.872-2.04-.971-.272-.1-.47-.15-.67.15-.198.3-.77.971-.944 1.171-.173.2-.347.225-.648.075-.301-.15-1.27-.468-2.42-1.493-.894-.798-1.5-1.783-1.674-2.083-.174-.3-.018-.462.13-.611.135-.134.3-.35.45-.525.151-.175.202-.3.303-.5.1-.2.05-.375-.025-.525-.075-.15-.671-1.62-.92-2.22-.241-.58-.487-.5-.67-.51-.172-.01-.37-.01-.568-.01-.198 0-.52.074-.792.372-.272.298-1.04 1.018-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.199 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.767-.721 2.015-1.419.247-.698.247-1.297.173-1.419-.074-.122-.272-.198-.573-.348zM12.067 20c-1.802 0-3.567-.484-5.111-1.4l-.366-.218-3.794.995 1.013-3.7-.239-.38C2.64 13.784 2 11.961 2 10.067 2 4.516 6.516 0 12.067 0 17.618 0 22.134 4.516 22.134 10.067 22.134 15.618 17.618 20 12.067 20zm6.953-15.914c-1.858-1.858-4.329-2.88-6.953-2.88-5.419 0-9.827 4.408-9.827 9.827 0 1.731.452 3.42 1.309 4.908l1.392 2.414-1.036 3.784 3.864-1.014 1.408.835c1.45.86 3.097 1.314 4.792 1.314 5.421 0 9.829-4.408 9.829-9.827 0-2.625-1.022-5.095-2.88-6.953z"/></svg>
+                  </span>
+                  <a href="https://wa.me/919876543210" target="_blank" class="group-hover:text-gold transition-colors duration-200">+91 98765 43210</a>
+                </li>
+                <li class="flex items-center group">
+                  <span class="text-gold mr-3">✉️</span>
+                  <a href="mailto:hello@velvetstudio.com" class="group-hover:text-gold transition-colors duration-200">hello@velvetstudio.com</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="reveal delay-200">
+              <h4 class="text-sm uppercase tracking-widest text-gold font-bold mb-6">Salon Hours</h4>
+              <ul class="space-y-4 text-gray-300">
+                <li class="flex justify-between border-b border-white/5 pb-2">
+                  <span>Monday - Saturday</span>
+                  <span class="text-gold">9 AM - 8 PM</span>
+                </li>
+                <li class="flex justify-between border-b border-white/5 pb-2">
+                  <span>Sunday</span>
+                  <span class="text-gold">10 AM - 6 PM</span>
+                </li>
+                <li class="pt-2 italic text-gray-500 text-sm">* Appointment only on holidays</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Line -->
+        <div class="border-t border-white/10 pt-12 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm reveal">
+          <p class="mb-4 md:mb-0">&copy; 2026 Velvet Studio. All rights reserved.</p>
+          <div class="flex space-x-8">
+            <a href="#" class="hover:text-gold transition-colors">Privacy Policy</a>
+            <a href="#" class="hover:text-gold transition-colors">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BOOKING MODAL -->
+    <div id="booking-modal" class="fixed inset-0 bg-dark/60 backdrop-blur-md z-[100] flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 px-4">
+      <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full overflow-hidden transform scale-95 transition-all duration-300 max-h-[90vh] flex flex-col">
+        <!-- Header -->
+        <div class="flex items-center justify-between px-8 py-6 border-b border-gold/10">
+          <div>
+            <h3 class="text-2xl font-bold text-dark font-heading">Book Your Experience</h3>
+            <p class="text-muted text-sm">Secure your spot at Velvet Studio</p>
+          </div>
+          <button id="close-modal" class="text-muted hover:text-gold transition-colors p-2" aria-label="Close modal">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+
+        <!-- Scrollable Form Container -->
+        <div class="overflow-y-auto px-8 py-6 flex-1">
+          <!-- Booking Form -->
+          <form id="booking-form" class="space-y-6">
+            <!-- Name Input -->
+            <div>
+              <label for="booking-name" class="block text-sm font-semibold text-dark/80 mb-2">Full Name</label>
+              <input type="text" id="booking-name" required placeholder="Jane Doe" class="w-full px-4 py-3 rounded-xl border border-gold/20 focus:border-gold focus:outline-none transition-colors text-dark placeholder:text-muted/50 bg-cream/20">
+            </div>
+
+            <!-- Phone Input -->
+            <div>
+              <label for="booking-phone" class="block text-sm font-semibold text-dark/80 mb-2">Phone Number</label>
+              <input type="tel" id="booking-phone" required placeholder="+91 XXXXX XXXXX" class="w-full px-4 py-3 rounded-xl border border-gold/20 focus:border-gold focus:outline-none transition-colors text-dark placeholder:text-muted/50 bg-cream/20">
+            </div>
+
+            <!-- Service Selection -->
+            <div>
+              <label class="block text-sm font-semibold text-dark/80 mb-3">Select Service</label>
+              <input type="hidden" id="selected-service" required>
+              <div class="grid grid-cols-2 gap-3" id="service-chips">
+                <button type="button" data-service="Haircut & Styling" class="service-chip border border-gold/20 rounded-xl p-3 text-left transition-all duration-200 hover:border-gold hover:bg-gold/5 flex flex-col justify-between h-24">
+                  <span class="text-2xl">✂️</span>
+                  <div>
+                    <div class="text-sm font-bold text-dark leading-tight">Hair & Styling</div>
+                    <div class="text-xs text-rose font-medium mt-0.5">₹299</div>
+                  </div>
+                </button>
+                <button type="button" data-service="Bridal Makeup" class="service-chip border border-gold/20 rounded-xl p-3 text-left transition-all duration-200 hover:border-gold hover:bg-gold/5 flex flex-col justify-between h-24">
+                  <span class="text-2xl">💄</span>
+                  <div>
+                    <div class="text-sm font-bold text-dark leading-tight">Bridal Makeup</div>
+                    <div class="text-xs text-rose font-medium mt-0.5">₹4999</div>
+                  </div>
+                </button>
+                <button type="button" data-service="Skin & Facial" class="service-chip border border-gold/20 rounded-xl p-3 text-left transition-all duration-200 hover:border-gold hover:bg-gold/5 flex flex-col justify-between h-24">
+                  <span class="text-2xl">✨</span>
+                  <div>
+                    <div class="text-sm font-bold text-dark leading-tight">Skin & Facial</div>
+                    <div class="text-xs text-rose font-medium mt-0.5">₹599</div>
+                  </div>
+                </button>
+                <button type="button" data-service="Spa & Wellness" class="service-chip border border-gold/20 rounded-xl p-3 text-left transition-all duration-200 hover:border-gold hover:bg-gold/5 flex flex-col justify-between h-24">
+                  <span class="text-2xl">🧴</span>
+                  <div>
+                    <div class="text-sm font-bold text-dark leading-tight">Spa & Wellness</div>
+                    <div class="text-xs text-rose font-medium mt-0.5">₹899</div>
+                  </div>
+                </button>
+              </div>
+            </div>
+
+            <!-- Date Picker -->
+            <div>
+              <label for="booking-date" class="block text-sm font-semibold text-dark/80 mb-2">Select Date</label>
+              <input type="date" id="booking-date" required class="w-full px-4 py-3 rounded-xl border border-gold/20 focus:border-gold focus:outline-none transition-colors text-dark bg-cream/20">
+            </div>
+
+            <!-- Time Slots -->
+            <div>
+              <label class="block text-sm font-semibold text-dark/80 mb-3">Preferred Time Slot</label>
+              <input type="hidden" id="selected-time" required>
+              <div class="grid grid-cols-3 gap-2" id="time-chips">
+                <button type="button" data-time="10:00 AM" class="time-chip border border-gold/20 rounded-lg py-2.5 text-center text-xs font-semibold text-dark hover:border-gold hover:bg-gold/5 transition-all">10:00 AM</button>
+                <button type="button" data-time="11:30 AM" class="time-chip border border-gold/20 rounded-lg py-2.5 text-center text-xs font-semibold text-dark hover:border-gold hover:bg-gold/5 transition-all">11:30 AM</button>
+                <button type="button" data-time="01:00 PM" class="time-chip border border-gold/20 rounded-lg py-2.5 text-center text-xs font-semibold text-dark hover:border-gold hover:bg-gold/5 transition-all">01:00 PM</button>
+                <button type="button" data-time="02:30 PM" class="time-chip border border-gold/20 rounded-lg py-2.5 text-center text-xs font-semibold text-dark hover:border-gold hover:bg-gold/5 transition-all">02:30 PM</button>
+                <button type="button" data-time="04:00 PM" class="time-chip border border-gold/20 rounded-lg py-2.5 text-center text-xs font-semibold text-dark hover:border-gold hover:bg-gold/5 transition-all">04:00 PM</button>
+                <button type="button" data-time="05:30 PM" class="time-chip border border-gold/20 rounded-lg py-2.5 text-center text-xs font-semibold text-dark hover:border-gold hover:bg-gold/5 transition-all">05:30 PM</button>
+              </div>
+            </div>
+
+            <!-- Validation Error Alert -->
+            <div id="booking-error" class="hidden text-sm text-rose font-medium bg-rose/5 p-3 rounded-lg border border-rose/10">
+              Please fill all fields and select a service & time slot.
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn-primary w-full py-4 text-base font-bold tracking-wide mt-2">Confirm Booking</button>
+          </form>
+
+          <!-- Success Screen (Hidden by default) -->
+          <div id="booking-success" class="hidden flex-col items-center text-center py-8 space-y-6">
+            <!-- Animated Checkmark -->
+            <div class="success-checkmark w-20 h-20 bg-green-100 rounded-full flex items-center justify-center text-green-500">
+              <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="animate-bounce"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            </div>
+            
+            <div class="space-y-2">
+              <h4 class="text-2xl font-bold font-heading text-dark">Booking Confirmed!</h4>
+              <p class="text-muted text-sm px-4">Your appointment has been scheduled successfully. We look forward to seeing you.</p>
+            </div>
+
+            <!-- Booking Summary Card -->
+            <div class="bg-cream/40 border border-gold/10 rounded-2xl p-5 w-full text-left space-y-3">
+              <div class="flex justify-between text-xs text-muted">
+                <span>Booking ID:</span>
+                <span id="summary-id" class="font-bold text-dark font-mono">VS-XXXXX</span>
+              </div>
+              <div class="border-t border-gold/10 my-1"></div>
+              <div class="space-y-1.5">
+                <div class="flex justify-between text-sm">
+                  <span class="text-muted">Client:</span>
+                  <span id="summary-name" class="font-semibold text-dark">Jane Doe</span>
+                </div>
+                <div class="flex justify-between text-sm">
+                  <span class="text-muted">Service:</span>
+                  <span id="summary-service" class="font-semibold text-dark">Haircut & Styling</span>
+                </div>
+                <div class="flex justify-between text-sm">
+                  <span class="text-muted">Date:</span>
+                  <span id="summary-date" class="font-semibold text-dark">July 12, 2026</span>
+                </div>
+                <div class="flex justify-between text-sm">
+                  <span class="text-muted">Time Slot:</span>
+                  <span id="summary-time" class="font-semibold text-dark">11:30 AM</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="flex flex-col w-full gap-3 pt-2">
+              <button id="btn-add-calendar" class="btn-outline w-full py-3 text-sm">🗓️ Add to Google Calendar</button>
+              <button id="btn-success-close" class="btn-primary w-full py-3 text-sm">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

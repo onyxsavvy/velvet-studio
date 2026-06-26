@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDF6EC;
+  --color-dark: #1A1A1A;
+  --color-dark-premium: #0F0A09;
+  --color-gold: #C9956C;
+  --color-rose: #8B5E52;
+  --color-muted: #6B6B6B;
+  --color-card: #FFFFFF;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+
+  --animate-fade-up: fade-up 0.6s ease-out forwards;
+  --animate-fade-in: fade-in 0.8s ease-out forwards;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-cream font-body text-dark;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gold text-white px-8 py-3 rounded-full font-medium transition-all duration-300 hover:bg-rose hover:shadow-lg active:scale-95;
+  }
+
+  .btn-outline {
+    @apply border-2 border-gold text-gold px-8 py-3 rounded-full font-medium transition-all duration-300 hover:bg-gold hover:text-white active:scale-95;
+  }
+
+  .nav-link {
+    @apply text-dark/80 hover:text-gold transition-colors duration-200 font-medium relative py-1;
+  }
+
+  .nav-link::after {
+    @apply content-[''] absolute bottom-0 left-0 w-0 h-0.5 bg-gold transition-all duration-300;
+  }
+
+  .nav-link:hover::after {
+    @apply w-full;
+  }
+
+  .nav-link.active::after {
+    @apply w-full;
+  }
+
+  .glass-card {
+    @apply bg-card rounded-2xl shadow-sm border border-gold/10 transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-24;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-cream;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gold/50 rounded-full hover:bg-gold;
+}
+
+.reveal {
+  opacity: 0;
+}
+
+.reveal.active {
+  @apply animate-fade-up;
+}
+
+/* Booking Modal styling */
+#booking-modal.active {
+  @apply opacity-100 pointer-events-auto;
+}
+
+#booking-modal.active > div {
+  @apply scale-100;
+}
+
+.service-chip.active {
+  @apply border-gold bg-gold/10 shadow-sm ring-1 ring-gold;
+}
+
+.time-chip.active {
+  @apply bg-gold text-white border-gold shadow-sm;
+}
+
+.success-checkmark {
+  animation: scale-up 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes scale-up {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
